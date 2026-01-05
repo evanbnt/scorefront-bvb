@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BVB ScoreCenter – Accueil</title>
+  <!-- Lien vers le style dans le dossier assets -->
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="home">
+
+  <header>
+    <div class="container">
+      <h1>BVB ScoreCenter</h1>
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="resultats.html">Résultats</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Section Présentation -->
+    <section class="card">
+      <h2>Borussia Dortmund</h2>
+      <p>
+        Bienvenue sur le site officiel des résultats du <strong>Borussia Dortmund</strong>.
+        Suivez les matchs en direct.
+      </p>
+      <p class="tech-info">
+        Données : MySQL (Aiven) + API (Render).
+      </p>
+    </section>
+
+    <!-- Encart Prochain Match -->
+    <section class="card">
+      <h2>Prochain match</h2>
+      <div id="next-match">
+        <p class="loading">Chargement du prochain match...</p>
+      </div>
+    </section>
+
+    <!-- Encart Dernier Résultat -->
+    <section class="card">
+      <h2>Dernier résultat</h2>
+      <div id="last-match">
+        <p class="loading">Chargement du dernier résultat...</p>
+      </div>
+    </section>
+
+    <div id="error-message"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 ScoreCenter BVB</p>
+  </footer>
+
+  <!-- Lien vers le script dans le dossier assets -->
+  <script src="assets/main.js"></script>
+</body>
+</html>
